@@ -1,0 +1,600 @@
+<!-- Operator Licence Review Page Content -->
+<!-- SEO-optimized, modern layout for WordPress -->
+
+<style>
+  .nct-review-page {
+    font-family: inherit;
+    line-height: 1.6;
+    color: #333;
+  }
+
+  .nct-hero-section {
+    background: linear-gradient(135deg, #1e3a5f 0%, #2c5282 100%);
+    color: #fff;
+    padding: 60px 30px;
+    border-radius: 12px;
+    margin-bottom: 40px;
+    text-align: center;
+  }
+
+  .nct-hero-section h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #fff;
+  }
+
+  .nct-hero-subtitle {
+    font-size: 1.25rem;
+    opacity: 0.95;
+    max-width: 800px;
+    margin: 0 auto 30px;
+  }
+
+  .nct-trust-badges {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+  }
+
+  .nct-trust-badge {
+    background: rgba(255,255,255,0.15);
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: 600;
+  }
+
+  .nct-section {
+    margin-bottom: 50px;
+  }
+
+  .nct-section h2 {
+    font-size: 1.8rem;
+    color: #1e3a5f;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 3px solid #e53e3e;
+    display: inline-block;
+  }
+
+  .nct-section h3 {
+    font-size: 1.3rem;
+    color: #2c5282;
+    margin-bottom: 15px;
+  }
+
+  .nct-intro-text {
+    font-size: 1.1rem;
+    color: #4a5568;
+    max-width: 900px;
+    margin-bottom: 30px;
+  }
+
+  .nct-features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+  }
+
+  .nct-feature-card {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 30px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .nct-feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  }
+
+  .nct-feature-icon {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, #e53e3e 0%, #c53030 100%);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+  }
+
+  .nct-feature-card h3 {
+    font-size: 1.2rem;
+    color: #1e3a5f;
+    margin-bottom: 12px;
+  }
+
+  .nct-feature-card p {
+    color: #4a5568;
+    font-size: 0.95rem;
+    margin: 0;
+  }
+
+  .nct-process-section {
+    background: #f8fafc;
+    padding: 50px 30px;
+    border-radius: 12px;
+    margin-bottom: 50px;
+  }
+
+  .nct-process-steps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+  }
+
+  .nct-process-step {
+    text-align: center;
+    position: relative;
+  }
+
+  .nct-step-number {
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(135deg, #1e3a5f 0%, #2c5282 100%);
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin: 0 auto 15px;
+  }
+
+  .nct-process-step h4 {
+    font-size: 1.1rem;
+    color: #1e3a5f;
+    margin-bottom: 10px;
+  }
+
+  .nct-process-step p {
+    color: #4a5568;
+    font-size: 0.9rem;
+  }
+
+  .nct-benefits-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .nct-benefits-list li {
+    padding: 15px 0 15px 45px;
+    position: relative;
+    border-bottom: 1px solid #e2e8f0;
+    font-size: 1.05rem;
+    color: #4a5568;
+  }
+
+  .nct-benefits-list li:last-child {
+    border-bottom: none;
+  }
+
+  .nct-benefits-list li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    top: 15px;
+    width: 28px;
+    height: 28px;
+    background: #48bb78;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.9rem;
+    font-weight: 700;
+  }
+
+  .nct-cta-section {
+    background: linear-gradient(135deg, #e53e3e 0%, #c53030 100%);
+    color: #fff;
+    padding: 50px 30px;
+    border-radius: 12px;
+    text-align: center;
+    margin-bottom: 50px;
+  }
+
+  .nct-cta-section h2 {
+    color: #fff;
+    border: none;
+    margin-bottom: 15px;
+    font-size: 2rem;
+  }
+
+  .nct-cta-section p {
+    font-size: 1.15rem;
+    opacity: 0.95;
+    margin-bottom: 30px;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .nct-cta-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+
+  .nct-btn {
+    display: inline-block;
+    padding: 16px 35px;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    cursor: pointer;
+  }
+
+  .nct-btn-primary {
+    background: #fff;
+    color: #e53e3e;
+  }
+
+  .nct-btn-primary:hover {
+    background: #f8fafc;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+  }
+
+  .nct-btn-secondary {
+    background: transparent;
+    color: #fff;
+    border: 2px solid #fff;
+  }
+
+  .nct-btn-secondary:hover {
+    background: rgba(255,255,255,0.1);
+    transform: translateY(-2px);
+  }
+
+  .nct-two-column {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: start;
+  }
+
+  @media (max-width: 768px) {
+    .nct-two-column {
+      grid-template-columns: 1fr;
+    }
+
+    .nct-hero-section h1 {
+      font-size: 1.8rem;
+    }
+
+    .nct-hero-section {
+      padding: 40px 20px;
+    }
+
+    .nct-trust-badges {
+      gap: 15px;
+    }
+
+    .nct-trust-badge {
+      padding: 8px 15px;
+      font-size: 0.8rem;
+    }
+  }
+
+  .nct-highlight-box {
+    background: linear-gradient(135deg, #ebf8ff 0%, #e6fffa 100%);
+    border-left: 4px solid #2c5282;
+    padding: 25px 30px;
+    border-radius: 0 10px 10px 0;
+    margin: 30px 0;
+  }
+
+  .nct-highlight-box h3 {
+    color: #1e3a5f;
+    margin-top: 0;
+    margin-bottom: 10px;
+  }
+
+  .nct-highlight-box p {
+    margin: 0;
+    color: #4a5568;
+  }
+
+  .nct-faq-section {
+    margin-bottom: 50px;
+  }
+
+  .nct-faq-item {
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    overflow: hidden;
+  }
+
+  .nct-faq-question {
+    padding: 20px 25px;
+    font-weight: 600;
+    color: #1e3a5f;
+    background: #f8fafc;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .nct-faq-answer {
+    padding: 20px 25px;
+    color: #4a5568;
+    line-height: 1.7;
+  }
+
+  .nct-contact-info {
+    background: #1e3a5f;
+    color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+  }
+
+  .nct-contact-info h3 {
+    color: #fff;
+    margin-bottom: 20px;
+  }
+
+  .nct-contact-item {
+    margin: 15px 0;
+    font-size: 1.1rem;
+  }
+
+  .nct-contact-item a {
+    color: #90cdf4;
+    text-decoration: none;
+  }
+
+  .nct-contact-item a:hover {
+    color: #fff;
+    text-decoration: underline;
+  }
+</style>
+
+<div class="nct-review-page">
+
+  <!-- Hero Section -->
+  <div class="nct-hero-section">
+    <h1>Operator Licence Compliance Review</h1>
+    <p class="nct-hero-subtitle">Expert on-site assessment of your transport operations by qualified Transport Management Consultants. Prepare for Traffic Commissioner audits with confidence.</p>
+    <div class="nct-trust-badges">
+      <span class="nct-trust-badge">CILT Approved Centre</span>
+      <span class="nct-trust-badge">JAUPT Approved</span>
+      <span class="nct-trust-badge">★★★★★ Trustpilot Rated</span>
+    </div>
+  </div>
+
+  <!-- Introduction Section -->
+  <div class="nct-section">
+    <h2>What is an Operator Licence Compliance Review?</h2>
+    <p class="nct-intro-text">Our comprehensive Operator Licence Compliance Review is a thorough examination of all your licensable activities. A qualified member of our Transport Management team will visit your site to conduct a detailed assessment of your operations, helping you identify strengths and areas for improvement before a Traffic Commissioner audit.</p>
+
+    <div class="nct-highlight-box">
+      <h3>Full Report Within 5 Working Days</h3>
+      <p>Upon completion of your Compliance Review, you'll receive a detailed report covering all reviewed aspects of your operation, complete with actionable recommendations to strengthen your compliance position.</p>
+    </div>
+  </div>
+
+  <!-- What We Review Section -->
+  <div class="nct-section">
+    <h2>What Does the Review Cover?</h2>
+    <p class="nct-intro-text">Our Operator Licence Compliance Review provides a deep dive into all critical areas of your transport operation:</p>
+
+    <div class="nct-features-grid">
+      <div class="nct-feature-card">
+        <div class="nct-feature-icon">📋</div>
+        <h3>Record Keeping & Reporting</h3>
+        <p>Comprehensive review of your documentation systems, ensuring all required records are maintained accurately and in compliance with regulatory requirements.</p>
+      </div>
+
+      <div class="nct-feature-card">
+        <div class="nct-feature-icon">⏱️</div>
+        <h3>Tachograph & Driver Hours</h3>
+        <p>Detailed analysis of tachograph records and driver hours compliance, identifying any potential infringements before they become enforcement issues.</p>
+      </div>
+
+      <div class="nct-feature-card">
+        <div class="nct-feature-icon">🔧</div>
+        <h3>Maintenance Schedules & Logs</h3>
+        <p>Thorough examination of your vehicle maintenance programmes, inspection schedules, and associated documentation to ensure roadworthiness compliance.</p>
+      </div>
+
+      <div class="nct-feature-card">
+        <div class="nct-feature-icon">📁</div>
+        <h3>Operating Centre Compliance</h3>
+        <p>Assessment of your operating centre facilities, vehicle parking arrangements, and environmental compliance with licence conditions.</p>
+      </div>
+
+      <div class="nct-feature-card">
+        <div class="nct-feature-icon">👥</div>
+        <h3>Driver Management</h3>
+        <p>Review of driver qualification records, licence checking procedures, and training documentation to ensure workforce compliance.</p>
+      </div>
+
+      <div class="nct-feature-card">
+        <div class="nct-feature-icon">📊</div>
+        <h3>Systems & Procedures</h3>
+        <p>Evaluation of your overall compliance management systems, identifying gaps and recommending best practice improvements.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Process Section -->
+  <div class="nct-process-section">
+    <h2 style="text-align: center; display: block; border-bottom: none;">How the Review Process Works</h2>
+
+    <div class="nct-process-steps">
+      <div class="nct-process-step">
+        <div class="nct-step-number">1</div>
+        <h4>Initial Consultation</h4>
+        <p>We discuss your operation and schedule a convenient date for the on-site review.</p>
+      </div>
+
+      <div class="nct-process-step">
+        <div class="nct-step-number">2</div>
+        <h4>On-Site Assessment</h4>
+        <p>Our Transport Management Consultant visits your premises to conduct a thorough review.</p>
+      </div>
+
+      <div class="nct-process-step">
+        <div class="nct-step-number">3</div>
+        <h4>Detailed Analysis</h4>
+        <p>We analyse all findings and prepare comprehensive recommendations.</p>
+      </div>
+
+      <div class="nct-process-step">
+        <div class="nct-step-number">4</div>
+        <h4>Report Delivery</h4>
+        <p>Receive your full compliance report within 5 working days with clear action points.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Benefits Section -->
+  <div class="nct-section">
+    <div class="nct-two-column">
+      <div>
+        <h2>Benefits of a Compliance Review</h2>
+        <ul class="nct-benefits-list">
+          <li>Identify compliance gaps before they result in enforcement action</li>
+          <li>Prepare confidently for Traffic Commissioner audits and DVSA inspections</li>
+          <li>Receive expert recommendations from qualified Transport Management professionals</li>
+          <li>Protect your Operator Licence from regulatory challenges</li>
+          <li>Improve operational efficiency through better compliance systems</li>
+          <li>Demonstrate due diligence and commitment to compliance</li>
+          <li>Reduce risk of Public Inquiry appearances</li>
+        </ul>
+      </div>
+
+      <div>
+        <h2>Who Should Book a Review?</h2>
+        <p class="nct-intro-text">Our Operator Licence Compliance Review is essential for:</p>
+        <ul class="nct-benefits-list">
+          <li>Operators preparing for DVSA desk-based assessments or audits</li>
+          <li>Companies that have received warning letters from the Traffic Commissioner</li>
+          <li>Businesses looking to strengthen their compliance position proactively</li>
+          <li>New licence holders wanting to establish best practice from the start</li>
+          <li>Operators who have experienced staff changes in transport management</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- CTA Section -->
+  <div class="nct-cta-section">
+    <h2>Book Your Compliance Review Today</h2>
+    <p>Don't wait for an audit to discover compliance issues. Our expert team is ready to help you strengthen your operation and protect your Operator Licence.</p>
+    <div class="nct-cta-buttons">
+      <a href="tel:02030264629" class="nct-btn nct-btn-primary">Call 020 3026 4629</a>
+      <a href="mailto:info@nationalcompliancetraining.co.uk" class="nct-btn nct-btn-secondary">Email Us</a>
+    </div>
+  </div>
+
+  <!-- FAQ Section -->
+  <div class="nct-section nct-faq-section">
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="nct-faq-item">
+      <div class="nct-faq-question">How long does the on-site review take?</div>
+      <div class="nct-faq-answer">The duration depends on the size of your operation and fleet. Typically, a comprehensive review takes between half a day to a full day. We'll discuss the expected timeframe during your initial consultation.</div>
+    </div>
+
+    <div class="nct-faq-item">
+      <div class="nct-faq-question">What should I prepare before the review?</div>
+      <div class="nct-faq-answer">We'll provide you with a checklist of documents and records to have available. This typically includes tachograph records, maintenance documentation, driver files, and your compliance management systems. Having these prepared ensures a thorough and efficient review.</div>
+    </div>
+
+    <div class="nct-faq-item">
+      <div class="nct-faq-question">Is this review the same as a DVSA audit?</div>
+      <div class="nct-faq-answer">While we assess many of the same areas that DVSA would examine, our review is a supportive, advisory service designed to help you improve. We identify issues and provide solutions, helping you prepare for official audits with confidence.</div>
+    </div>
+
+    <div class="nct-faq-item">
+      <div class="nct-faq-question">Do you cover the whole of the UK?</div>
+      <div class="nct-faq-answer">Yes, our Transport Management Consultants provide on-site compliance reviews throughout England, Scotland, and Wales. Contact us to discuss your location and arrange a visit.</div>
+    </div>
+
+    <div class="nct-faq-item">
+      <div class="nct-faq-question">What happens after I receive my report?</div>
+      <div class="nct-faq-answer">Your report will include clear, prioritised recommendations. We're available to discuss the findings and can provide ongoing support, including follow-up reviews or training such as our Operators Licence Awareness Training (OLAT) courses to help address any identified gaps.</div>
+    </div>
+  </div>
+
+  <!-- Related Services Section -->
+  <div class="nct-section">
+    <h2>Related Services</h2>
+    <p class="nct-intro-text">Complement your Compliance Review with our other Operator Licence services:</p>
+
+    <div class="nct-features-grid">
+      <div class="nct-feature-card">
+        <div class="nct-feature-icon">📝</div>
+        <h3>Operator Licence Applications</h3>
+        <p>Complete application management for Standard National, International, or Restricted licences. We handle the entire process from consultation through to licence award.</p>
+      </div>
+
+      <div class="nct-feature-card">
+        <div class="nct-feature-icon">🎓</div>
+        <h3>OLAT Training</h3>
+        <p>Operators Licence Awareness Training for directors and senior managers. Fully online via Zoom, covering all responsibilities in just one day.</p>
+      </div>
+
+      <div class="nct-feature-card">
+        <div class="nct-feature-icon">📜</div>
+        <h3>Transport Manager CPC</h3>
+        <p>CILT-approved Transport Manager Certificate of Professional Competence qualifications for Road Haulage and Passenger Transport.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Contact Section -->
+  <div class="nct-contact-info">
+    <h3>Get in Touch</h3>
+    <div class="nct-contact-item">
+      <strong>Phone:</strong> <a href="tel:02030264629">020 3026 4629</a>
+    </div>
+    <div class="nct-contact-item">
+      <strong>Email:</strong> <a href="mailto:info@nationalcompliancetraining.co.uk">info@nationalcompliancetraining.co.uk</a>
+    </div>
+    <p style="margin-top: 20px; opacity: 0.9;">CILT & JAUPT Approved Centre | Trusted by transport operators across the UK</p>
+  </div>
+
+</div>
+
+<!-- Schema.org Structured Data for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Operator Licence Compliance Review",
+  "provider": {
+    "@type": "Organization",
+    "name": "National Compliance Training",
+    "telephone": "020 3026 4629",
+    "email": "info@nationalcompliancetraining.co.uk",
+    "url": "https://nationalcompliancetraining.co.uk"
+  },
+  "description": "Comprehensive on-site Operator Licence Compliance Review by qualified Transport Management Consultants. Includes assessment of record keeping, tachograph compliance, maintenance schedules, and full report with recommendations.",
+  "areaServed": {
+    "@type": "Country",
+    "name": "United Kingdom"
+  },
+  "serviceType": "Transport Compliance Audit"
+}
+</script>
