@@ -1,0 +1,920 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fees &amp; Funding - Jack in the Box Day Nursery Nuneaton</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            font-size: 14px;
+            line-height: 1.6;
+            color: #555;
+            background-color: #fff;
+        }
+
+        /* Header */
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 40px;
+            background: #fff;
+            border-bottom: 1px solid #eee;
+        }
+
+        .logo img {
+            height: 80px;
+        }
+
+        .logo-placeholder {
+            width: 100px;
+            height: 80px;
+            background: linear-gradient(135deg, #e63946, #f4a261, #2a9d8f, #7b5b9a);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-family: 'Amatic SC', cursive;
+            font-size: 14px;
+            font-weight: 700;
+            text-align: center;
+            line-height: 1.1;
+        }
+
+        /* Navigation */
+        .nav {
+            display: flex;
+            gap: 30px;
+        }
+
+        .nav a {
+            text-decoration: none;
+            color: #7b5b9a;
+            font-size: 13px;
+            text-align: center;
+            transition: color 0.3s;
+        }
+
+        .nav a:hover {
+            color: #a94a76;
+        }
+
+        .nav-icon {
+            font-size: 24px;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #7b5b9a 0%, #a94a76 100%);
+            color: white;
+            padding: 50px 40px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-family: 'Amatic SC', cursive;
+            font-size: 48px;
+            font-weight: 700;
+            margin-bottom: 15px;
+            letter-spacing: 2px;
+        }
+
+        .hero-contact {
+            font-size: 15px;
+            margin-bottom: 8px;
+        }
+
+        .hero-contact a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .hero-contact a:hover {
+            text-decoration: underline;
+        }
+
+        /* Main Content */
+        .main-content {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        /* Section Styling */
+        .section {
+            margin-bottom: 50px;
+        }
+
+        .section-title {
+            font-family: 'Amatic SC', cursive;
+            font-size: 36px;
+            font-weight: 700;
+            color: #7b5b9a;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #f7941d;
+        }
+
+        .section-intro {
+            background: #f9f9f9;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 25px;
+            border-left: 4px solid #7b5b9a;
+        }
+
+        .section-intro p {
+            margin-bottom: 10px;
+        }
+
+        .section-intro p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* Tables */
+        .fee-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 25px;
+            background: #fff;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .fee-table thead {
+            background: #7b5b9a;
+            color: white;
+        }
+
+        .fee-table th {
+            padding: 15px 12px;
+            text-align: center;
+            font-weight: 600;
+            font-size: 13px;
+        }
+
+        .fee-table th:first-child {
+            text-align: left;
+        }
+
+        .fee-table td {
+            padding: 12px;
+            border-bottom: 1px solid #eee;
+            text-align: center;
+            font-size: 13px;
+        }
+
+        .fee-table td:first-child {
+            text-align: left;
+            font-weight: 600;
+            color: #555;
+        }
+
+        .fee-table tbody tr:hover {
+            background: #f9f5fc;
+        }
+
+        .fee-table tbody tr:last-child td {
+            border-bottom: none;
+        }
+
+        .fee-table .session-time {
+            font-size: 11px;
+            color: #888;
+            display: block;
+            font-weight: normal;
+        }
+
+        .fee-table .free-cell {
+            color: #2a9d8f;
+            font-weight: 700;
+        }
+
+        .fee-table .note {
+            font-size: 11px;
+            color: #888;
+            font-style: italic;
+        }
+
+        /* Info Boxes */
+        .info-box {
+            background: linear-gradient(135deg, #a94a76 0%, #c4467a 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 8px;
+            margin: 30px 0;
+        }
+
+        .info-box h3 {
+            font-family: 'Amatic SC', cursive;
+            font-size: 28px;
+            margin-bottom: 15px;
+        }
+
+        .info-box ul {
+            margin-left: 20px;
+        }
+
+        .info-box li {
+            margin-bottom: 8px;
+        }
+
+        /* Highlight Box */
+        .highlight-box {
+            background: #fff8e6;
+            border: 2px solid #f7941d;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 25px 0;
+        }
+
+        .highlight-box h4 {
+            color: #f7941d;
+            font-size: 16px;
+            margin-bottom: 10px;
+        }
+
+        /* Two Column Section */
+        .two-column {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin: 30px 0;
+        }
+
+        @media (max-width: 768px) {
+            .two-column {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .column-box {
+            background: #f9f9f9;
+            padding: 25px;
+            border-radius: 8px;
+        }
+
+        .column-box h3 {
+            font-family: 'Amatic SC', cursive;
+            font-size: 26px;
+            color: #7b5b9a;
+            margin-bottom: 15px;
+        }
+
+        .column-box ul {
+            margin-left: 18px;
+        }
+
+        .column-box li {
+            margin-bottom: 8px;
+        }
+
+        /* Button */
+        .btn {
+            display: inline-block;
+            background: #f7941d;
+            color: white;
+            padding: 12px 30px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background: #e8851a;
+        }
+
+        /* Food Section */
+        .food-section {
+            background: #f5f0f7;
+            padding: 30px;
+            border-radius: 8px;
+            margin: 30px 0;
+        }
+
+        .food-section h3 {
+            font-family: 'Amatic SC', cursive;
+            font-size: 32px;
+            color: #7b5b9a;
+            margin-bottom: 20px;
+        }
+
+        /* Creative Curriculum */
+        .curriculum-list {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+            margin: 20px 0;
+        }
+
+        @media (max-width: 600px) {
+            .curriculum-list {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .curriculum-list li {
+            background: white;
+            padding: 10px 15px;
+            border-radius: 5px;
+            list-style: none;
+            border-left: 3px solid #f7941d;
+        }
+
+        /* Payment Section */
+        .payment-section {
+            background: #7b5b9a;
+            color: white;
+            padding: 30px;
+            border-radius: 8px;
+            margin: 30px 0;
+        }
+
+        .payment-section h3 {
+            font-family: 'Amatic SC', cursive;
+            font-size: 28px;
+            margin-bottom: 15px;
+        }
+
+        .bank-details {
+            background: rgba(255,255,255,0.15);
+            padding: 15px 20px;
+            border-radius: 5px;
+            margin-top: 15px;
+            font-family: monospace;
+            font-size: 14px;
+        }
+
+        /* Important Notice */
+        .important-notice {
+            background: #fff0f0;
+            border: 2px solid #e63946;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+
+        .important-notice h4 {
+            color: #e63946;
+            margin-bottom: 10px;
+        }
+
+        /* Footer */
+        .footer {
+            background: #333;
+            color: #aaa;
+            padding: 30px 40px;
+            text-align: center;
+            font-size: 13px;
+        }
+
+        .footer a {
+            color: #f7941d;
+            text-decoration: none;
+        }
+
+        /* Responsive Navigation */
+        @media (max-width: 900px) {
+            .header {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            .nav {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 15px;
+            }
+
+            .hero h1 {
+                font-size: 36px;
+            }
+
+            .fee-table {
+                font-size: 12px;
+            }
+
+            .fee-table th, .fee-table td {
+                padding: 8px 6px;
+            }
+        }
+
+        /* Print Styles */
+        @media print {
+            .header, .footer, .nav {
+                display: none;
+            }
+
+            .hero {
+                background: #7b5b9a !important;
+                -webkit-print-color-adjust: exact;
+            }
+
+            .fee-table thead {
+                background: #7b5b9a !important;
+                -webkit-print-color-adjust: exact;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">
+            <div class="logo-placeholder">JACK IN THE BOX</div>
+            <!-- Replace with actual logo: <img src="logo.png" alt="Jack in the Box Day Nursery"> -->
+        </div>
+        <nav class="nav">
+            <a href="index.html">
+                <span class="nav-icon">&#127968;</span>
+                Home
+            </a>
+            <a href="rooms.html">
+                <span class="nav-icon">&#128106;</span>
+                Rooms
+            </a>
+            <a href="fees.html">
+                <span class="nav-icon">&#128181;</span>
+                Funding
+            </a>
+            <a href="news.html">
+                <span class="nav-icon">&#128240;</span>
+                News
+            </a>
+            <a href="gallery.html">
+                <span class="nav-icon">&#128247;</span>
+                Gallery
+            </a>
+            <a href="curriculum.html">
+                <span class="nav-icon">&#128218;</span>
+                Curriculum
+            </a>
+            <a href="policies.html">
+                <span class="nav-icon">&#128196;</span>
+                Policies
+            </a>
+            <a href="contact.html">
+                <span class="nav-icon">&#128222;</span>
+                Contact Us
+            </a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Jack in the Box Day Nursery</h1>
+        <p class="hero-contact">119 Manor Court Road, Nuneaton, CV11 5HQ</p>
+        <p class="hero-contact">
+            Landline: <a href="tel:02476383060">02476 383060</a> |
+            Mobile: <a href="tel:07398182215">07398 182215</a>
+        </p>
+        <p class="hero-contact">
+            Email: <a href="mailto:info@jackintheboxnuneaton.co.uk">info@jackintheboxnuneaton.co.uk</a>
+        </p>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Fees Introduction -->
+        <section class="section">
+            <h2 class="section-title">Fees from January 2026</h2>
+            <div class="highlight-box">
+                <h4>Please Note</h4>
+                <p>Fees are due to be reviewed April 2026</p>
+            </div>
+            <div class="section-intro">
+                <p><strong>Jack in the Box Day Nursery is open from 08:00 - 17:45 for 51 weeks of the year.</strong></p>
+                <p>Funded sessions are offered term time only for 38 weeks of the year.</p>
+            </div>
+        </section>
+
+        <!-- Working Parent 30 Hours Funding -->
+        <section class="section">
+            <h2 class="section-title">Working Parent 30 Hours Funding Entitlement</h2>
+            <div class="section-intro">
+                <p>For children entitled to 30 hours funding, this will be offered as 30 hours per week across 5 full days Monday to Friday. Free funded hours will be offered <strong>09:00 - 15:00</strong> for 38 weeks of the year.</p>
+                <p>We will only be offering 30 hours funding to <strong>10% of our children</strong>. Just because your child may be eligible, they will not automatically be offered the 30 hours with Jack in the Box - this will be offered subject to availability.</p>
+                <p>30 hour spaces are allocated on a <strong>first come, first served</strong> basis. Should our spaces be full, your child will be added to the waiting list. Although we may not be able to offer you 30 hours, you will still be able to access your 15 funded hours and are welcome to pay for additional hours.</p>
+            </div>
+
+            <table class="fee-table">
+                <thead>
+                    <tr>
+                        <th>Sessions</th>
+                        <th>Times</th>
+                        <th>Under 2's</th>
+                        <th>2-3 Year Olds</th>
+                        <th>Over 3's</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>
+                            Breakfast Club
+                            <span class="session-time">(includes toast/cereal)</span>
+                        </td>
+                        <td>
+                            08:00 - 09:00
+                            <span class="session-time">Breakfast only offered to children in by 08:20</span>
+                        </td>
+                        <td>&pound;10.00</td>
+                        <td>&pound;9.50</td>
+                        <td>&pound;9.00</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            Funded Sessions
+                            <span class="session-time">For 38 weeks of the year</span>
+                        </td>
+                        <td>09:00 - 15:00</td>
+                        <td class="free-cell">Free</td>
+                        <td class="free-cell">Free</td>
+                        <td class="free-cell">Free</td>
+                    </tr>
+                    <tr>
+                        <td>Additional Hours</td>
+                        <td>Per hour</td>
+                        <td>&pound;8.50</td>
+                        <td>&pound;8.00</td>
+                        <td>&pound;7.50</td>
+                    </tr>
+                    <tr>
+                        <td>Optional Snack Consumables</td>
+                        <td>Per session</td>
+                        <td>&pound;1.50</td>
+                        <td>&pound;1.50</td>
+                        <td>&pound;1.50</td>
+                    </tr>
+                    <tr>
+                        <td>Optional Lunch Consumables</td>
+                        <td>-</td>
+                        <td>&pound;4.00</td>
+                        <td>&pound;4.00</td>
+                        <td>&pound;4.00</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            Tea Time Club
+                            <span class="session-time">(Hot food provided)</span>
+                        </td>
+                        <td>17:00 - 17:45</td>
+                        <td>&pound;10.50</td>
+                        <td>&pound;10.00</td>
+                        <td>&pound;9.50</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            Enrolment Fee
+                            <span class="session-time note">*Refunded after headcount day for children solely in receipt of funded hours</span>
+                        </td>
+                        <td>-</td>
+                        <td>&pound;60.00*</td>
+                        <td>&pound;60.00*</td>
+                        <td>&pound;60.00*</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Universal and Working Parent 15 Hours Funding -->
+        <section class="section">
+            <h2 class="section-title">Universal and Working Parent 15 Hours Funding</h2>
+            <div class="section-intro">
+                <p>Maximum of <strong>15 hours per week</strong> to be used for 38 weeks of the year, term time only.</p>
+                <p>Depending on eligibility, funding can be used as either <strong>5 morning sessions</strong> or <strong>5 afternoon sessions</strong> of 08:30-11:30 or 13:00-16:00.</p>
+                <p>An enrolment fee of &pound;60.00 is required to secure your child's place - this will be refunded after headcount day to those children solely in receipt of funded hours.</p>
+                <p><strong>All fees must be paid two weeks in advance.</strong></p>
+                <p>If funded children leave before the headcount day, you will be charged full fees at our hourly rate. If children leave to start another setting and that setting is not prepared to transfer the funding, then you will be charged for sessions attended.</p>
+                <p>Children must attend for a minimum of <strong>2 sessions each week</strong>. Each session is a minimum of 3 hours.</p>
+            </div>
+
+            <table class="fee-table">
+                <thead>
+                    <tr>
+                        <th>Sessions</th>
+                        <th>Times</th>
+                        <th>Under 2's</th>
+                        <th>2-3 Year Olds</th>
+                        <th>Over 3's</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>
+                            Breakfast Club
+                            <span class="session-time">(includes toast/cereal)</span>
+                        </td>
+                        <td>
+                            08:00 - 09:00
+                            <span class="session-time">Breakfast only offered to children in by 08:20</span>
+                        </td>
+                        <td>&pound;10.00</td>
+                        <td>&pound;9.50</td>
+                        <td>&pound;9.00</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            Funded Sessions
+                            <span class="session-time">For 38 weeks of the year</span>
+                        </td>
+                        <td>08:30 - 11:30 or<br>13:00 - 16:00</td>
+                        <td class="free-cell">Free</td>
+                        <td class="free-cell">Free</td>
+                        <td class="free-cell">Free</td>
+                    </tr>
+                    <tr>
+                        <td>Additional Hours</td>
+                        <td>Per hour</td>
+                        <td>&pound;8.50</td>
+                        <td>&pound;8.00</td>
+                        <td>&pound;7.50</td>
+                    </tr>
+                    <tr>
+                        <td>Optional Snack Consumables</td>
+                        <td>Per session</td>
+                        <td>&pound;1.50</td>
+                        <td>&pound;1.50</td>
+                        <td>&pound;1.50</td>
+                    </tr>
+                    <tr>
+                        <td>Optional Lunch Consumables</td>
+                        <td>-</td>
+                        <td>&pound;4.00</td>
+                        <td>&pound;4.00</td>
+                        <td>&pound;4.00</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            Tea Time Club
+                            <span class="session-time">(with tea)</span>
+                        </td>
+                        <td>17:00 - 17:45</td>
+                        <td>&pound;10.50</td>
+                        <td>&pound;10.00</td>
+                        <td>&pound;9.50</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            Enrolment Fee
+                            <span class="session-time note">*Refunded after headcount day for children solely in receipt of funded hours</span>
+                        </td>
+                        <td>-</td>
+                        <td>&pound;60.00*</td>
+                        <td>&pound;60.00*</td>
+                        <td>&pound;60.00*</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- 2 Help Funding -->
+        <section class="section">
+            <h2 class="section-title">2 Help Funding</h2>
+            <div class="section-intro">
+                <p>Maximum of <strong>15 hours per week</strong> to be used for 38 weeks of the year, term time only.</p>
+                <p>Depending on eligibility, funding can be used as either <strong>5 morning sessions</strong> or <strong>5 afternoon sessions</strong> of 08:30-11:30 or 13:00-16:00.</p>
+                <p><strong>Children in receipt of 2 Help Funding do not need to pay an enrolment fee.</strong></p>
+            </div>
+
+            <table class="fee-table">
+                <thead>
+                    <tr>
+                        <th>Sessions</th>
+                        <th>Times</th>
+                        <th>Over 2's</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Optional Snack Consumables</td>
+                        <td>Per session</td>
+                        <td>&pound;1.50</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            Funded Sessions
+                            <span class="session-time">For 38 weeks of the year</span>
+                        </td>
+                        <td>08:30 - 11:30 or<br>13:00 - 16:00</td>
+                        <td class="free-cell">Free</td>
+                    </tr>
+                    <tr>
+                        <td>Enrolment Fee</td>
+                        <td>-</td>
+                        <td class="free-cell">Free</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- EYPP and DAF -->
+        <div class="two-column">
+            <div class="column-box">
+                <h3>Early Years Pupil Premium (EYPP)</h3>
+                <p>The Early Years Pupil Premium is a funding initiative aimed at improving educational outcomes for disadvantaged children aged <strong>9 months to 4 years</strong>, providing up to <strong>&pound;570 per child per year</strong> to eligible early years providers.</p>
+                <p style="margin-top: 15px;"><strong>Who can apply:</strong></p>
+                <p>You can apply if your child is aged 9 months to 4 years old and you receive any of the following:</p>
+                <ul style="margin-top: 10px;">
+                    <li>30 hours of Free Childcare for Working Parents</li>
+                    <li>15 hours of free childcare for 2 year olds if you get extra support</li>
+                    <li>15 hours of free childcare for all 3 and 4 year olds</li>
+                </ul>
+                <p style="margin-top: 15px;"><strong>You must also receive at least one of:</strong></p>
+                <ul style="margin-top: 10px;">
+                    <li>Income Support</li>
+                    <li>Income-based Jobseeker's Allowance</li>
+                    <li>Income-related Employment and Support Allowance</li>
+                    <li>Support under part six of the Immigration and Asylum Act 1999</li>
+                    <li>The guaranteed element of State Pension Credit</li>
+                    <li>Universal Credit (household income less than &pound;7,400 a year after tax, not including benefits)</li>
+                </ul>
+                <p style="margin-top: 15px;">You may also get EYPP if your child is currently being looked after by a local authority in England or Wales, or if your child has left care through adoption, special guardianship order, or a child arrangements order.</p>
+            </div>
+
+            <div class="column-box">
+                <h3>Disability Access Fund (DAF)</h3>
+                <p>Your child's early years provider could get <strong>&pound;938 a year</strong> to help with their education and support. This will be paid direct to your early years provider.</p>
+                <p style="margin-top: 15px;"><strong>Eligibility:</strong></p>
+                <p>Your early years provider can apply if your child receives Disability Living Allowance for children and one of the following:</p>
+                <ul style="margin-top: 10px;">
+                    <li>30 hours of Free Childcare for Working Parents</li>
+                    <li>15 hours of free childcare for 2 year olds if you get extra support</li>
+                    <li>15 hours of free childcare for all 3 and 4 year olds</li>
+                </ul>
+                <p style="margin-top: 15px;"><strong>You do not need to use all of your hours to be eligible for disability access funding.</strong></p>
+                <div style="margin-top: 20px; padding: 15px; background: #7b5b9a; border-radius: 5px; color: white;">
+                    <p>For more information regarding EYPP and DAF please speak to us, or visit:</p>
+                    <p style="margin-top: 8px;"><a href="https://www.beststartinlife.gov.uk" target="_blank" style="color: #f7941d;">www.beststartinlife.gov.uk</a></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- No Funding -->
+        <section class="section">
+            <h2 class="section-title">No Funding</h2>
+            <table class="fee-table">
+                <thead>
+                    <tr>
+                        <th>Sessions</th>
+                        <th>Times</th>
+                        <th>Under 2's</th>
+                        <th>2-3 Year Olds</th>
+                        <th>Over 3's</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>
+                            Breakfast Club
+                            <span class="session-time">(includes toast/cereal)</span>
+                        </td>
+                        <td>
+                            08:00 - 09:00
+                            <span class="session-time">Breakfast only offered to children in by 08:20</span>
+                        </td>
+                        <td>&pound;10.00</td>
+                        <td>&pound;9.50</td>
+                        <td>&pound;9.00</td>
+                    </tr>
+                    <tr>
+                        <td>Hourly Rate</td>
+                        <td>Per hour</td>
+                        <td>&pound;8.50</td>
+                        <td>&pound;8.00</td>
+                        <td>&pound;7.50</td>
+                    </tr>
+                    <tr>
+                        <td>Snacks</td>
+                        <td>Per &frac12; day session</td>
+                        <td>&pound;1.50</td>
+                        <td>&pound;1.50</td>
+                        <td>&pound;1.50</td>
+                    </tr>
+                    <tr>
+                        <td>Lunch</td>
+                        <td>-</td>
+                        <td>&pound;4.00</td>
+                        <td>&pound;4.00</td>
+                        <td>&pound;4.00</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            Tea Time Club
+                            <span class="session-time">(Hot food provided)</span>
+                        </td>
+                        <td>17:00 - 17:45</td>
+                        <td>&pound;10.50</td>
+                        <td>&pound;10.00</td>
+                        <td>&pound;9.50</td>
+                    </tr>
+                    <tr>
+                        <td>Enrolment Fee</td>
+                        <td>-</td>
+                        <td>&pound;60.00</td>
+                        <td>&pound;60.00</td>
+                        <td>&pound;60.00</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Food Section -->
+        <section class="food-section">
+            <h3>Food</h3>
+            <p><strong>Breakfast Club (08:00 - 08:20):</strong> Toast/cereal and a drink of milk.</p>
+            <p style="margin-top: 15px;"><strong>Morning Snack (09:00):</strong> A selection of fruit, raisins and breadsticks. Milk and water will also be on offer.</p>
+            <p style="margin-top: 15px;"><strong>Lunch:</strong> A packed lunch provided by us consisting of sandwiches/crackers/wraps and snacks such as yoghurt, fruit, crisps and a biscuit.</p>
+            <p style="margin-top: 15px;"><strong>Afternoon Snack (14:00):</strong> A selection of fruit, raisins and breadsticks. Milk and water will also be on offer.</p>
+            <p style="margin-top: 15px;"><strong>Tea Time Club (17:00):</strong> Hot food such as chunky vegetable stew, soup and a bread roll, pasta &amp; pasta sauce.</p>
+
+            <div class="important-notice" style="margin-top: 25px;">
+                <h4>Important Food Information</h4>
+                <p>All food consumables are optional - you can provide your own as an alternative.</p>
+                <p style="margin-top: 10px;">If you choose to provide your own snacks and lunch for your child, due to food storage and safety regulations, you will be required to provide an <strong>ice pack within your child's lunch box</strong> to ensure that food is kept cool.</p>
+                <p style="margin-top: 10px;">We are unable to reheat or cook any food brought from home due to environmental health regulations. All food brought into the setting must strictly adhere to our food from home policy, particularly due to allergies within the nursery and food hygiene regulations.</p>
+            </div>
+        </section>
+
+        <!-- Creative Curriculum Fund -->
+        <section class="section">
+            <h2 class="section-title">Creative Curriculum Fund (Voluntary)</h2>
+            <div class="section-intro">
+                <p>The Government issued guidelines from April 2025 stating:</p>
+                <p style="font-style: italic; margin: 15px 0; padding-left: 20px; border-left: 3px solid #f7941d;">"Local authorities should inform providers that they can charge parents for certain extras related to the free hours, but these charges must be voluntary for the parent: Consumables used by the child such as nappies and suncream; Meals and snacks consumed by the child; Additional optional activities like events, celebrations, specialist classes (such as music or foreign languages) or other activities not essential to the effective delivery of the early years foundation stage (EYFS) statutory framework".</p>
+                <p>Therefore, we have introduced a <strong>voluntary creative curriculum fund</strong> offering children and parents access to a range of resources and activities.</p>
+            </div>
+
+            <h4 style="color: #7b5b9a; margin-bottom: 15px;">Our Creative Curriculum Fund Offers:</h4>
+            <ul class="curriculum-list">
+                <li>Access to all creative activities</li>
+                <li>Group activities such as music and movement</li>
+                <li>Cooking activities</li>
+                <li>Community walks/outings</li>
+                <li>Seasonal handmade gifts (Christmas, Mother's/Father's Day)</li>
+                <li>Seasonal events (Easter egg hunt, teddy bears picnic)</li>
+                <li>Parents evenings</li>
+                <li>Access to your child's online learning journal via Tapestry</li>
+                <li>Access to the book library</li>
+                <li>External visitors (Creative Flair, Brilliant Brushers)</li>
+            </ul>
+
+            <div class="highlight-box">
+                <h4>Contribution</h4>
+                <p>The creative curriculum fund will be a voluntary contribution of <strong>&pound;20 per term</strong> (there are 3 terms throughout the year).</p>
+                <p style="margin-top: 10px;"><strong>Christmas term will increase to &pound;30</strong> due to fun week being included where extra craft activities will be made.</p>
+            </div>
+        </section>
+
+        <!-- Payment Information -->
+        <div class="payment-section">
+            <h3>Payment Information</h3>
+            <p><strong>Childcare vouchers are accepted.</strong></p>
+            <p style="margin-top: 15px;">Four weeks' notice, in writing, is required if you wish to withdraw your child's place. If you require to change your child's sessions, we require four weeks' notice - therefore four weeks' fees will be payable.</p>
+            <p style="margin-top: 15px;">Fees need to be paid one month in advance, or at the start of each week.</p>
+            <p style="margin-top: 15px;"><strong>Late payment charges:</strong> &pound;15.00 per each late week.</p>
+            <p style="margin-top: 15px;"><strong>Late collection of children:</strong> &pound;2.00 per each late minute (payable in cash).</p>
+            <p style="margin-top: 15px;"><strong>Fees are still payable during sickness/holidays.</strong> Fees are also still payable during non-funded weeks - this will mean that your child can attend for their normal hours if you need, or you can reduce hours so that you are still paying the same that you would during funded weeks.</p>
+
+            <div class="bank-details">
+                <strong>Bank Details for Standing Order:</strong><br>
+                Barclays Bank<br>
+                Jack in the Box Day Nursery (Nuneaton) Ltd<br>
+                Account Number: 13599957<br>
+                Sort Code: 20-49-08<br>
+                <em>Please use your child's name as a reference</em>
+            </div>
+        </div>
+
+        <!-- Contact CTA -->
+        <div style="text-align: center; margin: 40px 0;">
+            <p style="font-size: 16px; margin-bottom: 20px;">Have questions about our fees or funding options?</p>
+            <a href="contact.html" class="btn">Contact Us</a>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Jack in the Box Day Nursery (Nuneaton) Ltd. All rights reserved.</p>
+        <p style="margin-top: 10px;">119 Manor Court Road, Nuneaton, CV11 5HQ | Tel: <a href="tel:02476383060">02476 383060</a></p>
+    </footer>
+
+</body>
+</html>
